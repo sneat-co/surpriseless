@@ -3,14 +3,11 @@
   "name": "surpriseless",
   "compatibility_date": "2026-06-23",
   "workers_dev": true,
-  // Worker entry runs first (run_worker_first) so it can 301 the www host to
-  // the canonical apex before static asset matching; all other requests fall
-  // through to the Astro build via the ASSETS binding.
-  "main": "worker.js",
+  // www -> apex (surpriseless.com) is handled by a zone-level Cloudflare
+  // Redirect Rule (Rules -> Redirect Rules), which runs before Workers and
+  // keeps static-asset serving free. This worker stays pure static assets.
   "assets": {
-    "directory": "./dist",
-    "binding": "ASSETS",
-    "run_worker_first": true
+    "directory": "./dist"
   },
   // surpriseless.com + www are attached to this worker as Cloudflare **Custom
   // Domains** (Cloudflare manages the proxied DNS record + TLS cert). Declaring
