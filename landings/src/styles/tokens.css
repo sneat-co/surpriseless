@@ -1,0 +1,38 @@
+/*
+ * Surpriseless design tokens — "calm foresight & confidence".
+ * Deep indigo "horizon" primary with a warm amber "headlight" accent — the
+ * two emotional notes of the product (a heads-up before trouble, and the
+ * reassurance of seeing clearly ahead). Deliberately distinct from
+ * ReQuoter's teal-green, RSVP.express's warm coral, and GameBoard's dark scoreboard.
+ */
+:root {
+  /* Brand — indigo → sky, with an amber foresight accent */
+  --su-indigo: #4f46e5;        /* primary — CTAs, accents */
+  --su-indigo-strong: #4338ca; /* hover / shade */
+  --su-sky: #a5b4fc;           /* light accent */
+  --su-amber: #f59e0b;         /* warm "headlight" — foresight & good news */
+  --su-amber-soft: #fde9c8;    /* amber tint background */
+  --su-ink: #111a3a;           /* primary text + footer */
+  --su-muted: #5b6480;         /* muted text */
+
+  /* Chrome */
+  --su-bg: #f8f9fe;            /* page background */
+  --su-surface: #ffffff;       /* cards */
+  --su-soft: #f3f4fd;          /* alt section */
+  --su-hero-1: #eef1ff;        /* hero gradient top */
+  --su-hero-2: #dfe4ff;        /* hero gradient bottom */
+  --su-border: #e6e8f5;
+  --su-danger: #d64545;
+
+  /* Status pills */
+  --su-live-bg: #e0e7ff;       /* indigo tint */
+  --su-live-ink: #3730a3;
+  --su-soon-bg: #eef0f6;
+  --su-soon-ink: #5b6480;
+
+  /* Type & shape */
+  --su-font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --su-radius: 16px;
+  --su-radius-pill: 999px;
+  --su-shadow: 0 10px 26px rgba(17, 26, 58, 0.12);
+}

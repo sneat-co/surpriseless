@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Surpriseless">
+  <rect width="64" height="64" rx="14" fill="#4f46e5"/>
+  <!-- forward-looking forecast line rising toward a "headlight" point ahead -->
+  <path d="M12 44 L26 36 L38 40 L52 20" fill="none" stroke="#a5b4fc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- the point ahead: foresight / the light you see coming -->
+  <circle cx="52" cy="20" r="6" fill="#f59e0b"/>
+  <circle cx="52" cy="20" r="11" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.55"/>
+</svg>
