@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const url = new URL('/about/tech-stack/', Astro.site).href;
+const schema = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'AboutPage', name: 'How the Surpriseless website is built', url },
+  { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: 'Tech stack', item: url },
+  ] },
+] };
+---
+
+<BaseLayout title="How the Surpriseless website is built — tech stack" description="How Astro and Cloudflare publish the Surpriseless explanation of money ahead.">
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <section class="section"><div class="container prose">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> / Tech stack</nav>
+    <p class="eyebrow">A clearer view of what is coming</p>
+    <h1>How the Surpriseless website is built</h1>
+    <p>A tech stack is the tools used to make a website or app. Surpriseless describes a view of upcoming bills, renewals, and income so expensive weeks can be seen before they arrive.</p>
+    <h2>This website</h2>
+    <p>Astro generates static HTML for the public pages. Cloudflare Workers serves those assets at surpriseless.com; the sitemap is generated from the pages in this repository.</p>
+    <h2>The product</h2>
+    <p>The site explains a financial timeline fed by dates and commitments across the Sneat ecosystem. This repository currently builds the public explanation of that product idea.</p>
+    <h2>Our tools used here</h2>
+    <p>The landing uses Astro and its sitemap integration. The page connects the timeline idea with other Sneat services that could provide useful dates and commitments.</p>
+    <p><strong>Related projects:</strong> <a href="https://requoter.app/about/tech-stack/">ReQuoter</a> focuses on recurring insurance quotes, and <a href="https://sneat.co/about/tech-stack/">Sneat Co.</a> is the wider ecosystem.</p>
+    <p class="back"><a href="/">← Back to Surpriseless</a></p>
+  </div></section>
+</BaseLayout>
+
+<style>
+  .prose { max-width: 720px; }
+  .prose h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin-bottom: var(--space-3); }
+  .prose h2 { font-size: 1.25rem; margin-top: var(--space-4); }
+  .back { margin-top: var(--space-4); font-weight: 600; }
+</style>
