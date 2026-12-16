@@ -45,6 +45,36 @@ const feeds = [
 ---
 
 <BaseLayout>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Surpriseless",
+        "url": "https://surpriseless.com/",
+        "publisher": {
+          "@id": "https://sneat.co/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Sneat Co.",
+        "url": "https://sneat.co",
+        "@id": "https://sneat.co/#organization"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Surpriseless",
+        "url": "https://surpriseless.com/",
+        "publisher": {
+          "@id": "https://sneat.co/#organization"
+        },
+        "description": "Stop being surprised by money.",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web"
+      }
+    ]
+  })} />
   <!-- Hero -->
   <section class="hero">
     <div class="container">
